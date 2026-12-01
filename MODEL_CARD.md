@@ -59,8 +59,7 @@ Consumed by:
   distribution; unsuspended operation before the operator has
   confirmed the target behavior.
 - **Known limitations:** ⚠ TO CONFIRM
-- **Redistribution status:** ⚠ TO CONFIRM (Apache-2.0 with the code /
-  separate license / controlled external download only)
+- **Redistribution status:** Apache-2.0, the same license as the code
 
 ## SF_TRON2A/encoder.onnx
 
@@ -74,7 +73,7 @@ Consumed by:
   above; not intended to be used with any other policy.
 - **Out-of-scope use:** as above.
 - **Known limitations:** ⚠ TO CONFIRM
-- **Redistribution status:** ⚠ TO CONFIRM
+- **Redistribution status:** Apache-2.0, the same license as the code
 
 ## WF_TRON2A/policy.onnx
 
@@ -92,7 +91,7 @@ Consumed by:
   operating envelope outside the training / evaluation distribution;
   unsuspended operation before the operator has confirmed behavior.
 - **Known limitations:** ⚠ TO CONFIRM
-- **Redistribution status:** ⚠ TO CONFIRM
+- **Redistribution status:** Apache-2.0, the same license as the code
 
 ## WF_TRON2A/encoder.onnx
 
@@ -106,7 +105,7 @@ Consumed by:
   above; not intended to be used with any other policy.
 - **Out-of-scope use:** as above.
 - **Known limitations:** ⚠ TO CONFIRM
-- **Redistribution status:** ⚠ TO CONFIRM
+- **Redistribution status:** Apache-2.0, the same license as the code
 
 ## DASF_TRON2A/policy.onnx
 
@@ -129,8 +128,7 @@ Consumed by:
   evaluation distribution; unsuspended operation before the operator
   has confirmed the target behavior.
 - **Known limitations:** ⚠ TO CONFIRM
-- **Redistribution status:** ⚠ TO CONFIRM (Apache-2.0 with the code /
-  separate license / controlled external download only)
+- **Redistribution status:** Apache-2.0, the same license as the code
 
 ## DASF_TRON2A/encoder.onnx
 
@@ -144,7 +142,7 @@ Consumed by:
   above; not intended to be used with any other policy.
 - **Out-of-scope use:** as above.
 - **Known limitations:** ⚠ TO CONFIRM
-- **Redistribution status:** ⚠ TO CONFIRM
+- **Redistribution status:** Apache-2.0, the same license as the code
 
 ---
 

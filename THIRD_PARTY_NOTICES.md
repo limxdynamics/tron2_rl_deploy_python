@@ -33,17 +33,17 @@ applicable licenses and re-distribution terms.
 ## 2. Checked-in model weights (ONNX)
 
 This repository ships **six ONNX files** under `controllers/model/`.
-They are **binary weights, not source**, and their license status is
-independent of the Apache-2.0 license on the surrounding code.
+They are **binary weights, not source**. They are released under the
+Apache License 2.0, the same license as the surrounding code.
 
 | Path | Size (bytes) | SHA-256 | Model card row | Training run | Training data source | Redistribution |
 |------|-------------:|---------|----------------|--------------|----------------------|----------------|
-| `controllers/model/SF_TRON2A/policy.onnx`  | 791 050 | `0b353a087c912c33b9ba690560f3501cf7bf2bf25fde91c07ee2bdfb36502d3a` | [SF_TRON2A / policy](MODEL_CARD.md#sf_tron2apolicyonnx)  | ⚠ TO CONFIRM | ⚠ TO CONFIRM | ⚠ TO CONFIRM |
-| `controllers/model/SF_TRON2A/encoder.onnx` | 588 998 | `5f7e2b8865fda7c284f0dd98b79f5c1d78935c83cbf43bf311d768154937111e` | [SF_TRON2A / encoder](MODEL_CARD.md#sf_tron2aencoderonnx) | ⚠ TO CONFIRM | ⚠ TO CONFIRM | ⚠ TO CONFIRM |
-| `controllers/model/WF_TRON2A/policy.onnx`  | 770 148 | `3000df452681056738a15b46fa67f4f8436b34bbb6dcc6b22fa08b1b1f8dd071` | [WF_TRON2A / policy](MODEL_CARD.md#wf_tron2apolicyonnx)  | ⚠ TO CONFIRM | ⚠ TO CONFIRM | ⚠ TO CONFIRM |
-| `controllers/model/WF_TRON2A/encoder.onnx` | 503 276 | `507d0630d78873f7aabfeab4eae9d7669610d709fcc903c4296d1908da54b3e7` | [WF_TRON2A / encoder](MODEL_CARD.md#wf_tron2aencoderonnx) | ⚠ TO CONFIRM | ⚠ TO CONFIRM | ⚠ TO CONFIRM |
-| `controllers/model/DASF_TRON2A/policy.onnx`  | 863 234 | `473bae82c4b09420f1013c37b234ab7475c0183b0e7f79df50c72f744b5fa0ca` | [DASF_TRON2A / policy](MODEL_CARD.md#dasf_tron2apolicyonnx)  | ⚠ TO CONFIRM | ⚠ TO CONFIRM | ⚠ TO CONFIRM |
-| `controllers/model/DASF_TRON2A/encoder.onnx` | 852 848 | `31ff1f3f756298421c3d88e075103e5e9ada560573200f1ab42644ca7d14be51` | [DASF_TRON2A / encoder](MODEL_CARD.md#dasf_tron2aencoderonnx) | ⚠ TO CONFIRM | ⚠ TO CONFIRM | ⚠ TO CONFIRM |
+| `controllers/model/SF_TRON2A/policy.onnx`  | 791 050 | `0b353a087c912c33b9ba690560f3501cf7bf2bf25fde91c07ee2bdfb36502d3a` | [SF_TRON2A / policy](MODEL_CARD.md#sf_tron2apolicyonnx)  | ⚠ TO CONFIRM | ⚠ TO CONFIRM | Apache-2.0 |
+| `controllers/model/SF_TRON2A/encoder.onnx` | 588 998 | `5f7e2b8865fda7c284f0dd98b79f5c1d78935c83cbf43bf311d768154937111e` | [SF_TRON2A / encoder](MODEL_CARD.md#sf_tron2aencoderonnx) | ⚠ TO CONFIRM | ⚠ TO CONFIRM | Apache-2.0 |
+| `controllers/model/WF_TRON2A/policy.onnx`  | 770 148 | `3000df452681056738a15b46fa67f4f8436b34bbb6dcc6b22fa08b1b1f8dd071` | [WF_TRON2A / policy](MODEL_CARD.md#wf_tron2apolicyonnx)  | ⚠ TO CONFIRM | ⚠ TO CONFIRM | Apache-2.0 |
+| `controllers/model/WF_TRON2A/encoder.onnx` | 503 276 | `507d0630d78873f7aabfeab4eae9d7669610d709fcc903c4296d1908da54b3e7` | [WF_TRON2A / encoder](MODEL_CARD.md#wf_tron2aencoderonnx) | ⚠ TO CONFIRM | ⚠ TO CONFIRM | Apache-2.0 |
+| `controllers/model/DASF_TRON2A/policy.onnx`  | 863 234 | `473bae82c4b09420f1013c37b234ab7475c0183b0e7f79df50c72f744b5fa0ca` | [DASF_TRON2A / policy](MODEL_CARD.md#dasf_tron2apolicyonnx)  | ⚠ TO CONFIRM | ⚠ TO CONFIRM | Apache-2.0 |
+| `controllers/model/DASF_TRON2A/encoder.onnx` | 852 848 | `31ff1f3f756298421c3d88e075103e5e9ada560573200f1ab42644ca7d14be51` | [DASF_TRON2A / encoder](MODEL_CARD.md#dasf_tron2aencoderonnx) | ⚠ TO CONFIRM | ⚠ TO CONFIRM | Apache-2.0 |
 
 Evidence for SF/WF was collected 2026-07-16; DASF size and SHA-256
 were collected 2026-08-20. Digests were computed by `sha256sum` on
@@ -59,21 +59,17 @@ DASF files. Reproduce all six digests with:
 sha256sum controllers/model/*/policy.onnx controllers/model/*/encoder.onnx
 ```
 
-**Owner action required.** For each ONNX file above, the model owner
-and legal must confirm:
+**Redistribution is settled:** all six ONNX files are released under
+Apache-2.0 (confirmed 2026-12-01), on Hugging Face as well as here. The
+model owner still needs to record, for each file:
 
 1. **Provenance** — the exact training run / checkpoint / commit that
    produced this weight blob (SHA-256 recorded above pins the object).
 2. **Training data** — that no proprietary, customer, or third-party
    licensed data was used, or that any such data permits releasing a
    derived policy under Apache-2.0.
-3. **Redistribution** — whether the weight blob itself may be
-   re-distributed under Apache-2.0, under a separate license, or must
-   be moved to a controlled external download.
-
-Until every row above is cleared, the model files remain in the tree
-under an explicit `⚠ TO CONFIRM` hold. Do **not** silently remove them —
-this is a legal / policy decision, not an engineering one.
+The provenance and training-data columns stay marked `⚠ TO CONFIRM`
+until those records are filled in; they do not change the license above.
 
 ---
 

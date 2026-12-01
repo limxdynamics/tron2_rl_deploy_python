@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- The six ONNX policy weights are released under Apache-2.0, the same
+  license as the code. `THIRD_PARTY_NOTICES.md` §2 and every
+  `MODEL_CARD.md` entry now say so; provenance and training-data
+  records are still to be filled in.
+
 ### Added
 - Open-source scaffolding: `NOTICE`, `THIRD_PARTY_NOTICES.md`,
   `MODEL_CARD.md`, `SECURITY.md`, `CONTRIBUTING.md`, `CHANGELOG.md`.
