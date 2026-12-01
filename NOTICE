@@ -13,9 +13,11 @@ or at:
 
     http://www.apache.org/licenses/LICENSE-2.0
 
+The checked-in ONNX policy / encoder weights under `controllers/model/*/`
+are released under the same Apache License 2.0.
+
 Third-party components, vendored / referenced runtime dependencies, the
-LimX SDK submodule (`limxsdk-lowlevel`), the checked-in ONNX policy /
-encoder weights under `controllers/model/*/`, and documentation media
-have their own provenance and license status. See
+LimX SDK submodule (`limxsdk-lowlevel`) and documentation media have
+their own provenance and license status. See
 `THIRD_PARTY_NOTICES.md` and `MODEL_CARD.md` for the per-item breakdown
 and any `⚠ TO CONFIRM` items pending owner sign-off.
